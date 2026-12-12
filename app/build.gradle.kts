@@ -19,3 +19,5 @@ android {
 dependencies {
     implementation("com.google.android.gms:play-services-mlkit-document-scanner:16.0.0")
 }
+
+android { compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 } }
